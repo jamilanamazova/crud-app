@@ -1,0 +1,16 @@
+.modal-container{
+    position: fixed;
+    inset:0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fffefe9d;
+    backdrop-filter: blur(6px);
+}
+.modal-elem{
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px -1px violet;
+    display: grid;
+}
